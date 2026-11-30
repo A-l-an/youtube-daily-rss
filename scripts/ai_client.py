@@ -10,6 +10,13 @@ from urllib.parse import urlsplit
 
 DEFAULT_HKUST_GZ_BASE_URL = "https://gpt-api.hkust-gz.edu.cn/v1"
 DEFAULT_DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"
+LOCAL_TEXT_PROVIDER = "januswinwork"
+LOCAL_TEXT_MODEL = "qwen3.5-9b"
+LOCAL_TEXT_OPTIONS = {
+    "response_format": {"type": "json_object"},
+    "max_tokens": 16384,
+    "extra_body": {"chat_template_kwargs": {"enable_thinking": False}},
+}
 LOCAL_HKUST_GZ_PROJECT = Path("/Users/alan/Documents/Life/hkustgz-speech-tools")
 SHARED_PROVIDERS_ENV = Path.home() / ".config/janus-ai/providers.env"
 
@@ -72,8 +79,37 @@ def env_or_dotenv(name: str, extra_paths: Optional[Iterable[Path]] = None) -> Op
     return os.getenv(name) or read_dotenv_value(name, extra_paths)
 
 
+def use_local_text_model() -> bool:
+    return os.getenv("YDR_USE_LOCAL_TEXT_MODEL") == "true"
+
+
 def resolve_ai_credentials(config: Dict[str, Any], default_provider: str = "hkust_gz") -> AICredentials:
     provider = config.get("provider", default_provider)
+    if provider == LOCAL_TEXT_PROVIDER:
+        from portfolio_evidence import PortfolioEvidenceError, read_private_json
+
+        try:
+            config_path = Path.home() / ".config/youtube-daily-rss/local-text-model.json"
+            local = read_private_json(config_path)
+            base_url = local["base_url"]
+            key = local["api_key"]
+            if not isinstance(base_url, str):
+                raise ValueError()
+            endpoint = urlsplit(base_url)
+            if (
+                not isinstance(key, str) or not key or any(c.isspace() for c in key)
+                or endpoint.scheme != "https"
+                or not endpoint.hostname
+                or not endpoint.hostname.endswith(".ts.net")
+                or endpoint.netloc != endpoint.hostname
+                or endpoint.path != "/v1"
+                or endpoint.query or endpoint.fragment
+            ):
+                raise ValueError()
+        except (OSError, ValueError, TypeError, KeyError, PortfolioEvidenceError):
+            raise ValueError("Local text model configuration unavailable") from None
+        return AICredentials(provider=provider, api_key=key, base_url=base_url)
+
     if provider == "deepseek":
         local_paths = [Path.cwd() / ".env"]
         api_key = (
@@ -131,4 +167,9 @@ def make_openai_compatible_client(credentials: AICredentials) -> Any:
     kwargs: Dict[str, Any] = {"api_key": credentials.api_key}
     if credentials.base_url:
         kwargs["base_url"] = credentials.base_url
+    if credentials.provider == LOCAL_TEXT_PROVIDER:
+        from httpx import Client
+
+        kwargs["http_client"] = Client(trust_env=False, follow_redirects=False, timeout=600)
+        kwargs["max_retries"] = 0
     return OpenAI(**kwargs)

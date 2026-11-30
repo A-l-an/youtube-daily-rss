@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 import yaml
 from dotenv import load_dotenv
 
+from ai_client import LOCAL_TEXT_PROVIDER, use_local_text_model
 from asr import ASRResult, atomic_json, cache_root, read_checkpoint, transcribe_video
 from fetch_youtube import Video, confirmed_access_restriction, fetch_latest_video, fetch_video_for_report_date
 from rss import write_rss
@@ -47,7 +48,10 @@ def save_json(path: Path, data: Dict[str, Any]) -> None:
 
 def load_config() -> Dict[str, Any]:
     with CONFIG_PATH.open("r", encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+        config = yaml.safe_load(fh)
+    if use_local_text_model():
+        config["summary"].update(provider=LOCAL_TEXT_PROVIDER, fallback_models=[])
+    return config
 
 
 def ensure_state_shape(state: Dict[str, Any]) -> Dict[str, Any]:

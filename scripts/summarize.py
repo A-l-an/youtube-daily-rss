@@ -7,7 +7,10 @@ import re
 from dataclasses import dataclass, asdict
 from typing import Any, Dict, List, Optional
 
-from ai_client import make_openai_compatible_client, parse_model_json, resolve_ai_credentials
+from ai_client import (
+    LOCAL_TEXT_MODEL, LOCAL_TEXT_OPTIONS, LOCAL_TEXT_PROVIDER, make_openai_compatible_client,
+    parse_model_json, resolve_ai_credentials,
+)
 
 
 DEFAULT_MAX_TRANSCRIPT_CHARS = 60000
@@ -304,6 +307,8 @@ def _response_content(response: Any, *, reject_truncated: bool = False) -> str:
 
 
 def _summary_model(summary_config: Dict[str, Any]) -> str:
+    if summary_config.get("provider") == LOCAL_TEXT_PROVIDER:
+        return LOCAL_TEXT_MODEL
     if summary_config.get("provider") == "deepseek":
         return os.getenv("SUMMARY_MODEL") or summary_config.get("model") or "deepseek-flash"
     return os.getenv("SUMMARY_MODEL") or os.getenv("OPENAI_SUMMARY_MODEL") or summary_config.get("model", "gpt-4o-mini")
@@ -315,10 +320,12 @@ def _safe_summary_error(error: Exception, api_key: Optional[str]) -> str:
 
 
 def _call_openai_json(
-    client: Any, model: str, system_prompt: str, user_prompt: str, *, deepseek: bool = False
+    client: Any, model: str, system_prompt: str, user_prompt: str, *, deepseek: bool = False, local: bool = False
 ) -> Dict[str, Any]:
     kwargs: Dict[str, Any] = {}
-    if deepseek:
+    if local:
+        kwargs.update(LOCAL_TEXT_OPTIONS)
+    elif deepseek:
         kwargs.update(
             response_format={"type": "json_object"},
             max_tokens=16384,
@@ -333,10 +340,14 @@ def _call_openai_json(
         ],
         **kwargs,
     )
+    if local and (
+        response.model != model or not response.choices or response.choices[0].finish_reason != "stop"
+    ):
+        raise RuntimeError("Local model response was incomplete or used an unexpected model")
     content = _response_content(response, reject_truncated=deepseek)
 
     data = _extract_json(content)
-    if deepseek and (not isinstance(data, dict) or not data):
+    if (deepseek or local) and (not isinstance(data, dict) or not data):
         raise ValueError("LLM response did not include a non-empty JSON object")
     return data
 
@@ -421,7 +432,8 @@ def summarize_transcript(
         for candidate_model in models:
             try:
                 data = _call_openai_json(
-                    client, candidate_model, system_prompt, user_prompt, deepseek=credentials.provider == "deepseek"
+                    client, candidate_model, system_prompt, user_prompt,
+                    deepseek=credentials.provider == "deepseek", local=credentials.provider == LOCAL_TEXT_PROVIDER,
                 )
                 summary_html = _render_structured_digest(video, content_source, data, transcript_note)
                 return SummaryResult(
@@ -581,7 +593,8 @@ def summarize_daily_digest(
         for candidate_model in models:
             try:
                 data = _call_openai_json(
-                    client, candidate_model, system_prompt, user_prompt, deepseek=credentials.provider == "deepseek"
+                    client, candidate_model, system_prompt, user_prompt,
+                    deepseek=credentials.provider == "deepseek", local=credentials.provider == LOCAL_TEXT_PROVIDER,
                 )
                 summary_html = _render_daily_structured_digest(videos_for_render, content_source, data, transcript_note)
                 return SummaryResult(

@@ -15,7 +15,10 @@ from zoneinfo import ZoneInfo
 
 import yaml
 import ytdlp_opts
-from ai_client import resolve_ai_credentials, make_openai_compatible_client, parse_model_json
+from ai_client import (
+    LOCAL_TEXT_MODEL, LOCAL_TEXT_OPTIONS, LOCAL_TEXT_PROVIDER, make_openai_compatible_client,
+    parse_model_json, resolve_ai_credentials, use_local_text_model,
+)
 from portfolio_source import fetch_portfolio, PortfolioSourceError
 from portfolio_evidence import (REPO_ROOT, PortfolioEvidenceError, build_evidence, supports_direct, _direct_summary_views, private_path,
     private_directory, read_private_json, write_private_json, write_private_text)
@@ -166,19 +169,24 @@ def validate_analysis(data, payload):
     return data
 
 
-def analyze(payload):
+def analyze(payload, *, local=False):
+    model = LOCAL_TEXT_MODEL if local else MODEL
+    response_models = (LOCAL_TEXT_MODEL,) if local else RESPONSE_MODELS
+    options = LOCAL_TEXT_OPTIONS if local else {
+        'response_format': {'type': 'json_object'}, 'max_tokens': 32768, 'reasoning_effort': 'high',
+        'extra_body': {'thinking': {'type': 'enabled'}},
+    }
     try:
-        credentials = resolve_ai_credentials({'provider': 'deepseek'})
+        credentials = resolve_ai_credentials({'provider': LOCAL_TEXT_PROVIDER if local else 'deepseek'})
         with make_openai_compatible_client(credentials) as base_client:
-            response = base_client.with_options(timeout=180, max_retries=0).chat.completions.create(
-                model=MODEL, messages=[{'role': 'system', 'content': PROMPT},
-                                       {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False, allow_nan=False)}],
-                response_format={'type': 'json_object'}, max_tokens=32768, reasoning_effort='high',
-                extra_body={'thinking': {'type': 'enabled'}})
+            response = base_client.with_options(timeout=600 if local else 180, max_retries=0).chat.completions.create(
+                model=model, messages=[{'role': 'system', 'content': PROMPT},
+                                      {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False, allow_nan=False)}],
+                **options)
     except Exception:
         raise PortfolioGuidanceError('model_unavailable') from None
     try:
-        if response.model not in RESPONSE_MODELS:
+        if response.model not in response_models:
             raise PortfolioGuidanceError('model_mismatch')
         if not response.choices or response.choices[0].finish_reason != 'stop':
             raise PortfolioGuidanceError('model_response_incomplete')
@@ -221,14 +229,18 @@ def _label(value):
     return LABELS.get(value, '未知')
 
 
-def render_report(portfolio, evidence, data, confirmed, model):
+def render_report(portfolio, evidence, data, confirmed, model, *, requested_model=MODEL):
     sources = {s['evidence_id']: s for s in evidence['sources']}
     fetched_local = datetime.fromisoformat(portfolio['fetched_at'].replace('Z', '+00:00')).astimezone(ZoneInfo('Asia/Shanghai'))
     def links(refs):
         return '；'.join(f"[{_plain(sources[r]['channel'])} · {sources[r]['date']}]({sources[r]['url']})" for r in refs) or '无可用证据'
-    lines = [f"# 持仓指导 · {portfolio['as_of_date']}", '', f'请求模型：{MODEL}（高思考强度）',
-             f'实际返回模型：{model}', '旧版 V4 名称为兼容别名，不表示已退役的原生 V4 服务。',
-             f"持仓人工确认日期：{confirmed}", f"本地账本读取时间：{fetched_local:%Y-%m-%d %H:%M:%S}（北京时间）",
+    lines = [f"# 持仓指导 · {portfolio['as_of_date']}", '']
+    if requested_model == MODEL:
+        lines += [f'请求模型：{MODEL}（高思考强度）', f'实际返回模型：{model}',
+                  '旧版 V4 名称为兼容别名，不表示已退役的原生 V4 服务。']
+    else:
+        lines += [f'请求模型：{requested_model}（JanusWinWork）', f'实际返回模型：{model}']
+    lines += [f"持仓人工确认日期：{confirmed}", f"本地账本读取时间：{fetched_local:%Y-%m-%d %H:%M:%S}（北京时间）",
              f"最新可用观点日期：{evidence['latest_date'] or '无'}",
              f"近七日窗口：{evidence['window_start']} 至 {evidence['window_end']}（含首尾）",
              f"周证据状态：{_label(evidence['week_status'])}；实际覆盖：{', '.join(evidence['covered_dates']) or '无'}",
@@ -316,7 +328,10 @@ def _run(config_path, as_of, force, check_only):
         raise PortfolioGuidanceError('config_invalid')
     if not config['enabled']:
         return {'status': 'skipped', 'reason': 'disabled'}
-    if config.get('model', MODEL) != MODEL:
+    local = use_local_text_model()
+    requested_model = LOCAL_TEXT_MODEL if local else MODEL
+    response_models = (LOCAL_TEXT_MODEL,) if local else RESPONSE_MODELS
+    if not local and config.get('model', MODEL) != MODEL:
         raise PortfolioGuidanceError('model_must_be_flash')
     confirmed = date.fromisoformat(config['holdings_confirmed_at'])
     if confirmed > as_of or not isinstance(config.get('source'), dict):
@@ -343,9 +358,9 @@ def _run(config_path, as_of, force, check_only):
         evidence = build_evidence(summaries, as_of, cache, public_config.get('transcript', {}), recover_captions=not check_only)
         payload = _payload(portfolio, evidence, confirmed.isoformat())
         if check_only:
-            return {'status': 'checked', 'requested_model': MODEL, 'model': None,
+            return {'status': 'checked', 'requested_model': requested_model, 'model': None,
                     'output_dir': str(output), 'cache_dir': str(cache)}
-        fingerprint = hashlib.sha256(json.dumps({'model': MODEL, 'prompt': PROMPT, 'payload': payload},
+        fingerprint = hashlib.sha256(json.dumps({'model': requested_model, 'prompt': PROMPT, 'payload': payload},
             ensure_ascii=False, sort_keys=True, allow_nan=False).encode()).hexdigest()
         records = private_directory(cache / 'reports')
         existing = sorted(records.glob(f'{fingerprint}*.json'),
@@ -354,20 +369,20 @@ def _run(config_path, as_of, force, check_only):
         if existing and not force:
             record = read_private_json(existing[-1])
             if (record.get('schema_version') != 2 or record.get('fingerprint') != fingerprint
-                    or record.get('requested_model') != MODEL or record.get('model') not in RESPONSE_MODELS):
+                    or record.get('requested_model') != requested_model or record.get('model') not in response_models):
                 raise PortfolioGuidanceError('report_cache_invalid')
             validate_analysis(record['analysis'], payload)
             datetime.fromisoformat(record['fetched_at'].replace('Z', '+00:00'))
         if record is None:
-            analysis, model = analyze(payload)
+            analysis, model = analyze(payload, local=True) if local else analyze(payload)
             record = {'schema_version': 2, 'fingerprint': fingerprint, 'analysis': analysis,
-                      'requested_model': MODEL, 'model': model,
+                      'requested_model': requested_model, 'model': model,
                       'fetched_at': portfolio['fetched_at']}
             _revision(records, fingerprint, '.json', json.dumps(record, ensure_ascii=False, sort_keys=True) + '\n')
         report = render_report({**portfolio, 'fetched_at': record['fetched_at']}, evidence, record['analysis'],
-                               confirmed.isoformat(), record['model'])
+                               confirmed.isoformat(), record['model'], requested_model=requested_model)
         path, status = _revision(output, '持仓指导_日报', '.md', report, reuse=not force, date_suffix=f'_{as_of:%y-%m-%d}')
-        return {'status': status, 'requested_model': MODEL, 'model': record['model'], 'path': str(path)}
+        return {'status': status, 'requested_model': requested_model, 'model': record['model'], 'path': str(path)}
 
 
 def run(config_path: Path = DEFAULT_CONFIG, as_of: date | None = None, force: bool = False,

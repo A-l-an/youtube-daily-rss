@@ -186,5 +186,30 @@ class AICredentialsTests(unittest.TestCase):
             ai_client.resolve_ai_credentials({"provider": "openai"})
 
 
+class RunnerLocalTextModelTests(unittest.TestCase):
+    def test_missing_local_credentials_do_not_select_deepseek(self):
+        with tempfile.TemporaryDirectory() as home, patch.object(Path, "home", return_value=Path(home).resolve()):
+            with self.assertRaisesRegex(ValueError, 'Local text model configuration unavailable'):
+                ai_client.resolve_ai_credentials({'provider': 'januswinwork'})
+
+
+    def test_local_key_is_bound_to_tailscale_https_and_private_permissions(self):
+        with tempfile.TemporaryDirectory() as home, patch.object(Path, "home", return_value=Path(home).resolve()):
+            config = Path(home) / ".config/youtube-daily-rss/local-text-model.json"
+            config.parent.mkdir(parents=True)
+            local_endpoint = "https://example.tail1234.ts.net/v1"
+            config.write_text(json.dumps({"base_url": local_endpoint, "api_key": "synthetic-key"}))
+            config.chmod(0o600)
+            credentials = ai_client.resolve_ai_credentials({"provider": "januswinwork"})
+            self.assertEqual(credentials.base_url, local_endpoint)
+            config.chmod(0o644)
+            with self.assertRaisesRegex(ValueError, "Local text model configuration unavailable"):
+                ai_client.resolve_ai_credentials({"provider": "januswinwork"})
+            config.chmod(0o600)
+            config.write_text(json.dumps({"base_url": "https://api.deepseek.com/v1", "api_key": "synthetic-key"}))
+            with self.assertRaisesRegex(ValueError, "Local text model configuration unavailable"):
+                ai_client.resolve_ai_credentials({"provider": "januswinwork"})
+
+
 if __name__ == "__main__":
     unittest.main()
