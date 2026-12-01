@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-30T04:03:36.944379+00:00",
+  "last_run_at": "2026-12-01T04:48:14.246520+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -3264,6 +3264,42 @@
       "access_status": null,
       "access_reason": null,
       "status_observed_at": "2026-11-26T04:43:18.273031+00:00"
+    },
+    "NjscSlMhaVE": {
+      "channel_name": "视野环球财经",
+      "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+      "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
+      "url": "https://www.youtube.com/watch?v=NjscSlMhaVE",
+      "published": "2026-12-01T02:09:24+00:00",
+      "processed_at": "2026-12-01T04:46:00.048779+00:00",
+      "daily_digest_id": "daily-NjscSlMhaVE-tM4VJWdovhk",
+      "transcript_status": "unavailable",
+      "transcript_language": null,
+      "transcript_source": "unknown",
+      "asr_status": "success",
+      "summary_status": "success",
+      "source_status": "ASR",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-01T04:43:20.305393+00:00"
+    },
+    "tM4VJWdovhk": {
+      "channel_name": "NaNa说美股",
+      "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+      "title": "华尔街集体跳大神！NaNa说美股(2026.11.30)",
+      "url": "https://www.youtube.com/watch?v=tM4VJWdovhk",
+      "published": "2026-11-30T23:52:11+00:00",
+      "processed_at": "2026-12-01T04:46:00.048779+00:00",
+      "daily_digest_id": "daily-NjscSlMhaVE-tM4VJWdovhk",
+      "transcript_status": "success",
+      "transcript_language": "zh-Hans",
+      "transcript_source": "manual_caption",
+      "asr_status": "skipped",
+      "summary_status": "success",
+      "source_status": "captions",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-01T04:43:22.504363+00:00"
     }
   },
   "daily_digests": {
@@ -4562,8 +4598,8 @@
       "completion_status": "complete"
     },
     "daily-v2KyRWv3SHc-jJ1Oirhggg8": {
-      "processed_at": "2026-11-30T04:03:36.944379+00:00",
-      "last_attempted_at": "2026-11-30T04:03:36.944379+00:00",
+      "processed_at": "2026-12-01T04:48:14.246520+00:00",
+      "last_attempted_at": "2026-12-01T04:48:14.246520+00:00",
       "source_video_ids": [
         "v2KyRWv3SHc",
         "jJ1Oirhggg8"
@@ -4609,6 +4645,19 @@
       ],
       "summary_status": "success",
       "summary_model": "deepseek-flash",
+      "source_status": "mixed",
+      "coverage_status": "complete",
+      "completion_status": "complete"
+    },
+    "daily-NjscSlMhaVE-tM4VJWdovhk": {
+      "processed_at": "2026-12-01T04:46:00.048779+00:00",
+      "last_attempted_at": "2026-12-01T04:46:00.048779+00:00",
+      "source_video_ids": [
+        "NjscSlMhaVE",
+        "tM4VJWdovhk"
+      ],
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
       "source_status": "mixed",
       "coverage_status": "complete",
       "completion_status": "complete"
