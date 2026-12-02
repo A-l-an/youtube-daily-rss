@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-01T06:04:43.629381+00:00",
+  "last_run_at": "2026-12-02T04:48:11.015956+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -3300,6 +3300,42 @@
       "access_status": null,
       "access_reason": null,
       "status_observed_at": "2026-12-01T04:43:22.504363+00:00"
+    },
+    "6EEzWrJoIJc": {
+      "channel_name": "视野环球财经",
+      "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
+      "url": "https://www.youtube.com/watch?v=6EEzWrJoIJc",
+      "published": "2026-12-02T01:55:36+00:00",
+      "processed_at": "2026-12-02T04:46:36.634643+00:00",
+      "daily_digest_id": "daily-6EEzWrJoIJc-112yq4-JWEM",
+      "transcript_status": "unavailable",
+      "transcript_language": null,
+      "transcript_source": "unknown",
+      "asr_status": "success",
+      "summary_status": "success",
+      "source_status": "ASR",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-02T04:42:43.828090+00:00"
+    },
+    "112yq4-JWEM": {
+      "channel_name": "NaNa说美股",
+      "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+      "title": "Burry哥突袭老登们！NaNa说美股(2026.12.01)",
+      "url": "https://www.youtube.com/watch?v=112yq4-JWEM",
+      "published": "2026-12-01T23:23:59+00:00",
+      "processed_at": "2026-12-02T04:46:36.634643+00:00",
+      "daily_digest_id": "daily-6EEzWrJoIJc-112yq4-JWEM",
+      "transcript_status": "success",
+      "transcript_language": "zh-Hans",
+      "transcript_source": "yt_dlp_manual_subtitle",
+      "asr_status": "skipped",
+      "summary_status": "success",
+      "source_status": "captions",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-02T04:42:56.391608+00:00"
     }
   },
   "daily_digests": {
@@ -4598,8 +4634,8 @@
       "completion_status": "complete"
     },
     "daily-v2KyRWv3SHc-jJ1Oirhggg8": {
-      "processed_at": "2026-12-01T06:04:43.629381+00:00",
-      "last_attempted_at": "2026-12-01T06:04:43.629381+00:00",
+      "processed_at": "2026-12-02T04:48:11.015956+00:00",
+      "last_attempted_at": "2026-12-02T04:48:11.015956+00:00",
       "source_video_ids": [
         "v2KyRWv3SHc",
         "jJ1Oirhggg8"
@@ -4655,6 +4691,19 @@
       "source_video_ids": [
         "NjscSlMhaVE",
         "tM4VJWdovhk"
+      ],
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
+      "source_status": "mixed",
+      "coverage_status": "complete",
+      "completion_status": "complete"
+    },
+    "daily-6EEzWrJoIJc-112yq4-JWEM": {
+      "processed_at": "2026-12-02T04:46:36.634643+00:00",
+      "last_attempted_at": "2026-12-02T04:46:36.634643+00:00",
+      "source_video_ids": [
+        "6EEzWrJoIJc",
+        "112yq4-JWEM"
       ],
       "summary_status": "success",
       "summary_model": "qwen3.5-9b",
