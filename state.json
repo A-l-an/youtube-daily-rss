@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-02T05:59:01.681210+00:00",
+  "last_run_at": "2026-12-03T04:14:39.059323+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -3336,6 +3336,42 @@
       "access_status": null,
       "access_reason": null,
       "status_observed_at": "2026-12-02T04:42:56.391608+00:00"
+    },
+    "acO6pppG0xk": {
+      "channel_name": "视野环球财经",
+      "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+      "title": "美股 标普关键点位，踌躇不前！多空摩拳擦掌！AI企业采用率提升，利润不涨？一组迷惑的数据！",
+      "url": "https://www.youtube.com/watch?v=acO6pppG0xk",
+      "published": "2026-12-03T02:39:12+00:00",
+      "processed_at": "2026-12-03T04:12:49.705658+00:00",
+      "daily_digest_id": "daily-acO6pppG0xk-REzVQ1tFfKw",
+      "transcript_status": "unavailable",
+      "transcript_language": null,
+      "transcript_source": "unknown",
+      "asr_status": "success",
+      "summary_status": "success",
+      "source_status": "ASR",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-03T04:10:45.217210+00:00"
+    },
+    "REzVQ1tFfKw": {
+      "channel_name": "NaNa说美股",
+      "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+      "title": "老黄这事儿也有点悬！NaNa说美股(2026.12.02)",
+      "url": "https://www.youtube.com/watch?v=REzVQ1tFfKw",
+      "published": "2026-12-02T23:40:28+00:00",
+      "processed_at": "2026-12-03T04:12:49.705658+00:00",
+      "daily_digest_id": "daily-acO6pppG0xk-REzVQ1tFfKw",
+      "transcript_status": "success",
+      "transcript_language": "zh-Hans",
+      "transcript_source": "manual_caption",
+      "asr_status": "skipped",
+      "summary_status": "success",
+      "source_status": "captions",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-03T04:10:47.795845+00:00"
     }
   },
   "daily_digests": {
@@ -4634,8 +4670,8 @@
       "completion_status": "complete"
     },
     "daily-v2KyRWv3SHc-jJ1Oirhggg8": {
-      "processed_at": "2026-12-02T05:59:01.681210+00:00",
-      "last_attempted_at": "2026-12-02T05:59:01.681210+00:00",
+      "processed_at": "2026-12-03T04:14:39.059323+00:00",
+      "last_attempted_at": "2026-12-03T04:14:39.059323+00:00",
       "source_video_ids": [
         "v2KyRWv3SHc",
         "jJ1Oirhggg8"
@@ -4704,6 +4740,19 @@
       "source_video_ids": [
         "6EEzWrJoIJc",
         "112yq4-JWEM"
+      ],
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
+      "source_status": "mixed",
+      "coverage_status": "complete",
+      "completion_status": "complete"
+    },
+    "daily-acO6pppG0xk-REzVQ1tFfKw": {
+      "processed_at": "2026-12-03T04:12:49.705658+00:00",
+      "last_attempted_at": "2026-12-03T04:12:49.705658+00:00",
+      "source_video_ids": [
+        "acO6pppG0xk",
+        "REzVQ1tFfKw"
       ],
       "summary_status": "success",
       "summary_model": "qwen3.5-9b",
