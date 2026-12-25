@@ -43369,73 +43369,6 @@
     },
     {
       "item_type": "daily_digest",
-      "digest_id": "daily-WQCJfFODFVM-VYjvpMqqFSM",
-      "video_id": "daily-WQCJfFODFVM-VYjvpMqqFSM",
-      "source_video_ids": [
-        "WQCJfFODFVM",
-        "VYjvpMqqFSM"
-      ],
-      "channel_name": "视野环球财经 + NaNa说美股",
-      "title": "2026-12-20 美股视频融合摘要",
-      "url": "",
-      "published": "2026-12-20T05:11:44.080129+00:00",
-      "processed_at": "2026-12-20T05:11:44.080129+00:00",
-      "source_status": "link-only",
-      "content_source": "metadata only",
-      "summary_status": "link_only",
-      "summary_model": null,
-      "summary_error": null,
-      "summary_data": null,
-      "source_videos": [
-        {
-          "channel_name": "视野环球财经",
-          "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
-          "handle": "@RhinoFinance",
-          "video_id": "WQCJfFODFVM",
-          "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
-          "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
-          "published": "2026-12-19T00:33:04+00:00",
-          "source_status": "link-only",
-          "content_source": "metadata only",
-          "transcript_status": "unavailable",
-          "transcript_language": null,
-          "transcript_source": "unknown",
-          "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WQCJfFODFVM! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!; manual zh-Hans: yt-dlp did not produce manual subtitles for zh-Hans; manual zh: yt-dlp did not produce manual subtitles for zh; manual zh-CN: yt-dlp did not produce manual subtitles for zh-CN; manual en: yt-dlp did not produce manual subtitles for en; auto zh-Hans: yt-dlp did not produce auto subtitles for zh-Hans; auto zh: yt-dlp did not produce auto subtitles for zh; auto zh-CN: yt-dlp did not produce auto subtitles for zh-CN; auto en: yt-dlp did not produce auto subtitles for en",
-          "asr_status": "failed",
-          "asr_model": "large-v3-turbo",
-          "asr_error": "zh: yt-dlp audio download failed after 3 attempt(s): ERROR: [youtube] WQCJfFODFVM: Requested format is not available. Use --list-formats for a list of available formats",
-          "status_observed_at": "2026-12-20T04:28:37.939423+00:00"
-        },
-        {
-          "channel_name": "NaNa说美股",
-          "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
-          "handle": "@NaNaShuoMeiGu",
-          "video_id": "VYjvpMqqFSM",
-          "title": "可以躺平了！NaNa说美股(2026.12.18)",
-          "url": "https://www.youtube.com/watch?v=VYjvpMqqFSM",
-          "published": "2026-12-19T00:05:25+00:00",
-          "source_status": "link-only",
-          "content_source": "metadata only",
-          "transcript_status": "failed",
-          "transcript_language": null,
-          "transcript_source": "unknown",
-          "transcript_error": "HTTPSConnectionPool(host='www.youtube.com', port=443): Max retries exceeded with url: /watch?v=VYjvpMqqFSM (Caused by NewConnectionError(\"HTTPSConnection(host='www.youtube.com', port=443): Failed to establish a new connection: [Errno 65] No route to host\")); manual zh-Hans: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); manual zh: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); manual zh-CN: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); manual en: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); auto zh-Hans: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); auto zh: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); auto zh-CN: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')); auto en: ERROR: [youtube] VYjvpMqqFSM: Unable to download API page: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.'))",
-          "asr_status": "failed",
-          "asr_model": "large-v3-turbo",
-          "asr_error": "zh: xiemac ASR: invalid_response",
-          "status_observed_at": "2026-12-20T05:11:44.079604+00:00"
-        }
-      ],
-      "summary_html": "<h2>每日美股视频融合摘要</h2><p><strong>内容来源：</strong>metadata only</p><h3>来源视频</h3><ul><li><strong>视野环球财经：</strong><a href=\"https://www.youtube.com/watch?v=WQCJfFODFVM\">美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！</a><br><small>2026-12-19T00:33:04+00:00 · 内容来源：metadata only</small></li><li><strong>NaNa说美股：</strong><a href=\"https://www.youtube.com/watch?v=VYjvpMqqFSM\">可以躺平了！NaNa说美股(2026.12.18)</a><br><small>2026-12-19T00:05:25+00:00 · 内容来源：metadata only</small></li></ul><p>Transcript and ASR were unavailable, so only the original video links are provided.</p><p><strong>免责声明：</strong>该摘要仅用于信息整理，不构成投资建议</p><!-- coverage --><p>正文待补齐（0/2）；摘要待更新。视野环球财经：暂时无法获取视频音频，稍后重试。 NaNa说美股：暂未取得可用正文，稍后重试。 摘要暂未生成，稍后重试。</p><!-- /coverage -->",
-      "coverage_status": "pending",
-      "completion_status": "pending",
-      "summary_input_hash": "023acc76fee1d41d68e4b2f71a55a623ca44557f955a64d5d2f7cfa2e78b4da7",
-      "summary_attempt_input_hash": "023acc76fee1d41d68e4b2f71a55a623ca44557f955a64d5d2f7cfa2e78b4da7",
-      "summary_attempt_status": "link_only",
-      "summary_attempt_error": null
-    },
-    {
-      "item_type": "daily_digest",
       "digest_id": "daily-v2KyRWv3SHc-jJ1Oirhggg8",
       "video_id": "daily-v2KyRWv3SHc-jJ1Oirhggg8",
       "source_video_ids": [
@@ -44045,6 +43978,330 @@
       "completion_status": "pending",
       "summary_input_hash": "b74d38a93108c7ed59beb36765dc8a7e49ad2bc5236915e388817538401b6296",
       "summary_attempt_input_hash": "b74d38a93108c7ed59beb36765dc8a7e49ad2bc5236915e388817538401b6296",
+      "summary_attempt_status": "success",
+      "summary_attempt_error": null
+    },
+    {
+      "item_type": "daily_digest",
+      "digest_id": "daily-WQCJfFODFVM-VYjvpMqqFSM",
+      "video_id": "daily-WQCJfFODFVM-VYjvpMqqFSM",
+      "source_video_ids": [
+        "WQCJfFODFVM",
+        "VYjvpMqqFSM"
+      ],
+      "channel_name": "视野环球财经 + NaNa说美股",
+      "title": "美股三巫日反弹：AI 估值修复与宏观隐忧并存",
+      "url": "",
+      "published": "2026-12-20T05:11:44.080129+00:00",
+      "processed_at": "2026-12-25T11:30:52.910857+00:00",
+      "source_status": "mixed",
+      "content_source": "YouTube captions + metadata only",
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
+      "summary_error": null,
+      "summary_data": {
+        "title": "美股三巫日反弹：AI 估值修复与宏观隐忧并存",
+        "one_sentence_summary": "美股在三巫日及期权到期效应推动下集体收涨，科技股领涨但面临技术阻力与波动率定价分歧，同时日本央行加息引发流动性担忧。",
+        "source_quality_note": "来源视频 NaNa 说美股基于 YouTube 字幕转录，内容完整度较高，未发现明显截断或严重 ASR 错误；视野环球财经仅提供标题元数据，无具体文本内容可供分析。",
+        "asset_sections": [
+          {
+            "name": "标普 500 / SPX",
+            "type": "index",
+            "overall_stance": "偏多但谨慎（震荡修复）",
+            "merged_summary": "标普 500 指数在三大股指集体收涨的背景下表现强劲，盘中突破关键阻力位 7250 并站上 7300。NaNa 认为这是期权到期后的空头回补与对冲买盘推动的估值修复，而非宏观基本面反转，短期可能进入震荡修复阶段。视野环球财经未提及具体点位分析。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "看涨但预期转为震荡，认为反弹是筹码结构与波动率崩塌驱动的估值修复，非宏观拐点；短期需警惕获利回吐，长期取决于 AI 订单验证及通胀数据。",
+                "evidence": "指数轻松击穿 7250 并站上 7300；VIX 暴跌至 17.39 形成机械逼空；摩根大通领口期权组合可能牵引指数向 7245-7380 区域靠拢。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "市场情绪从极度悲观转向乐观"
+            ],
+            "differences": [
+              "NaNa 强调技术面阻力（7350/7430）和波动率风险，视野环球财经未提供具体技术观点。"
+            ],
+            "factual_context": [
+              "标普 500 涨 1.46%，纳指涨 1.92%。",
+              "VIX 单日暴跌 14.7%，两天内跌至 17.39。",
+              "三巫日期权交割规模创纪录（约 7.6 万亿美元）。",
+              "摩根大通领口期权组合保护下限设在 7245 点。"
+            ],
+            "risks": [
+              "VIX 与实际波动率利差拉大，若出现利空 VIX 可能重新抬头。",
+              "指数冲上 7350 点后做市商对冲策略改变，上涨阻力增加。",
+              "跌破 7200 点可能导致结构支撑失效。"
+            ]
+          },
+          {
+            "name": "纳指 / NDX",
+            "type": "index",
+            "overall_stance": "偏多（科技成长主导）",
+            "merged_summary": "纳指涨幅领先标普和道指，主要受科技成长股推动。NaNa 指出 QQQ 反弹力度强于大盘，资金流向被过度压制的科技估值区域。视野环球财经未提及具体表现。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "看好科技成长方向，认为 QQQ 触及 50 日均线，只要不跌破 660 即可看涨至年线 685；但上方 685-695 区域存在强阻力。",
+                "evidence": "QQQ 本周累涨 5.83%，明显强于标普与道指；触及 50 日均线支撑。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "科技股是本轮反弹的核心驱动力"
+            ],
+            "differences": [
+              "NaNa 提供了具体的支撑位（660）和阻力位（685-695），视野环球财经未提供。"
+            ],
+            "factual_context": [
+              "纳指涨 1.92%。",
+              "QQQ 触及 50 日均线。"
+            ],
+            "risks": [
+              "接近 685-695 区域（20 周均线与斐波那契分割线重合）需做好利润保护。",
+              "若回落跌破 660，看涨逻辑可能失效。"
+            ]
+          },
+          {
+            "name": "美光科技 / MU",
+            "type": "stock",
+            "overall_stance": "中性偏空（短期承压）",
+            "merged_summary": "尽管半导体板块整体反弹，但美光因财报指引不及预期而股价下跌。NaNa 认为这是获利回吐及增速放缓担忧所致，存储行业周期规律再次引发关注。视野环球财经未提及。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "短期看空或震荡，股价因 Q2 营收指引（680 亿 vs 预期 700 亿）不及预期而下跌；机构虽维持买入评级但下调目标价，预计存储股行情类似过山车。",
+                "evidence": "Q2 营收指引 680 亿美元未达 700 亿美元预期；股价昨日涨 7% 今日跌回年线附近。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "存储芯片需求面临下行压力"
+            ],
+            "differences": [
+              "NaNa 详细分析了财报细节及机构反应，视野环球财经未提供。"
+            ],
+            "factual_context": [
+              "美光股价昨日涨 7%，今日因财报指引下跌。",
+              "Q2 营收指引 680 亿美元，华尔街预期 700 亿美元。",
+              "有报道称阿里巴巴、字节跳动等中国科技企业寻求削减存储芯片采购量。"
+            ],
+            "risks": [
+              "存储行业周期规律可能导致股价剧烈波动。",
+              "中国科技巨头削减采购进一步施压需求预期。",
+              "SK 海力士股价随之回落，板块情绪受拖累。"
+            ]
+          },
+          {
+            "name": "耐克 / NKE",
+            "type": "stock",
+            "overall_stance": "偏空（长期复苏漫长）",
+            "merged_summary": "NaNa 指出耐克财报全面不及预期，所有业务线销售额下滑，预计营收增长需等到 2029 财年。建议投资者不要因股价看似便宜而抄底。视野环球财经未提及。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "强烈看空或回避，认为复苏之路漫长，怀疑股价能否回到 20 美元；核心运动服饰及中国业务面临持续逆风。",
+                "evidence": "总营收同比下降 11%；调整后每股收益 0.37 美元不及预期 0.39 美元；管理层预计销售将继续下滑至下一财年。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "公司基本面出现显著恶化"
+            ],
+            "differences": [
+              "NaNa 提供了详细的财务数据和未来预测，视野环球财经未提供。"
+            ],
+            "factual_context": [
+              "总营收同比下降 11%。",
+              "调整后每股收益 0.37 美元，不及预期 0.39 美元。",
+              "公司计划冻结招聘并削减差旅开支。"
+            ],
+            "risks": [
+              "核心运动服饰、乔丹及中国业务板块持续逆风。",
+              "没有任何规模性亮点能抵消整体压力。",
+              "股价可能长期低迷，看不到底。"
+            ]
+          },
+          {
+            "name": "Palantir / PLTR",
+            "type": "stock",
+            "overall_stance": "偏多（高估值风险）",
+            "merged_summary": "Palantir 股价重回 200 美元上方逼近历史新高，机构看好其企业 AI 投资回报逻辑。NaNa 认为逻辑强硬但估值过高，个人难以入手。视野环球财经未提及。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "长期逻辑看好（企业规模化部署 AI），但短期因估值过高而谨慎；股价逼近历史新高。",
+                "evidence": "股价重回 200 美元上方；华尔街多家机构近期看好增长前景。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "AI 应用商业化是核心驱动力"
+            ],
+            "differences": [
+              "NaNa 强调估值过高风险，视野环球财经未提供。"
+            ],
+            "factual_context": [
+              "股价重回 200 美元上方。",
+              "企业 AI 投资逐渐转向实际商业回报。"
+            ],
+            "risks": [
+              "估值过高，存在回调风险。",
+              "需要更多可验证的连续订单证据来支撑高估值。"
+            ]
+          },
+          {
+            "name": "日本央行 / 宏观流动性",
+            "type": "macro",
+            "overall_stance": "偏空（潜在压力）",
+            "merged_summary": "NaNa 指出日本央行加息至近 31 年高点，终结了全球套息交易的廉价资金来源，可能对美股流动性形成间接压力。视野环球财经未提及。",
+            "source_views": [
+              {
+                "channel_name": "NaNa 说美股",
+                "view": "警惕日本加息对全球流动性的负面影响，若日元走强或日债收益率上升，可能压制美股；市场已部分消化但风险犹存。",
+                "evidence": "日本央行以 7-2 投票结果加息 25 个基点至 1.50%；过去低利率环境为全球套息提供廉价资金。"
+              },
+              {
+                "channel_name": "视野环球财经",
+                "view": "未提及",
+                "evidence": "无文本内容"
+              }
+            ],
+            "common_points": [
+              "宏观环境变化影响风险资产"
+            ],
+            "differences": [
+              "NaNa 提供了具体的加息数据和历史背景，视野环球财经未提供。"
+            ],
+            "factual_context": [
+              "日本央行基准利率推高至 1.50%（近 31 年高点）。",
+              "投票结果 7-2。"
+            ],
+            "risks": [
+              "日元后续走强可能形成间接压力。",
+              "日本国债收益率进一步上升的风险。",
+              "全球风险资产依赖的低成本流动性正在发生变化。"
+            ]
+          }
+        ],
+        "core_key_points": [
+          "美股在三巫日及期权到期效应推动下集体收涨，科技股领涨但面临技术阻力与波动率定价分歧。",
+          "VIX 暴跌至 17.39 形成机械逼空，但实际波动率仍高，利差拉大预示潜在风险。",
+          "美光科技因营收指引不及预期股价下跌，存储行业周期规律再次引发担忧。",
+          "耐克财报全面不及预期，预计营收增长需等到 2029 财年，复苏之路漫长。",
+          "Palantir 股价逼近历史新高，机构看好其 AI 商业化逻辑但估值过高。",
+          "日本央行加息至近 31 年高点，可能终结全球套息交易的廉价资金来源，对美股流动性构成潜在压力。",
+          "标普 500 短期可能进入震荡修复阶段，关键阻力位在 7350-7430，支撑位在 7200。"
+        ],
+        "market_views": [
+          {
+            "view": "美股反弹本质是 AI 产业链极度悲观后的估值修复，而非宏观宽松交易或基本面拐点。",
+            "source": "NaNa 说美股"
+          },
+          {
+            "view": "接下来的反弹中仓位需克制，最暴力赚钱阶段已过，更可能进入上涨与回撤交替的震荡修复阶段。",
+            "source": "NaNa 说美股"
+          },
+          {
+            "view": "只要标普 500 守住 7200 点，年底反弹结构依然成立；一旦冲上 7350 点附近，上涨阻力会增加。",
+            "source": "NaNa 说美股"
+          }
+        ],
+        "mentioned_assets_events": [
+          "标普 500 (SPX)",
+          "纳斯达克综合指数 (NDX)",
+          "道琼斯工业平均指数 (DJI)",
+          "纳指科技股 ETF (QQQ)",
+          "美光科技 (MU)",
+          "SK 海力士 (SKHY)",
+          "Palantir (PLTR)",
+          "耐克 (NKE)",
+          "日本央行加息",
+          "三巫日期权交割",
+          "VIX 波动率指数"
+        ],
+        "investor_takeaways": [
+          "在机械买盘即将耗尽、VIX 利差高企的当下，纪律往往比判断更重要。",
+          "年底临近，全球资本市场的资金博弈将愈发激烈，下周更适合在关键阻力位做好利润保护，而非情绪上头追高。",
+          "对于科技股投资，需做好承受剧烈波动的心理准备，尤其是存储和 AI 硬件板块。",
+          "不要仅因股价看似便宜（如耐克）而抄底，需关注基本面是否真正改善。"
+        ],
+        "watch_original": "值得",
+        "uncertainties_or_risks": [
+          "VIX 与实际波动率利差拉大，若出现新的利空，VIX 仍有重新抬头的空间。",
+          "指数在关键阻力区域（7350-7430）遇到抛售时，反弹可能受阻。",
+          "日本央行加息后，若日元走强或日债收益率上升，可能对美股流动性形成间接压力。",
+          "AI 资本开支能否出现更多可验证的连续订单证据尚不确定。"
+        ],
+        "disclaimer": "该摘要仅用于信息整理，不构成投资建议。"
+      },
+      "source_videos": [
+        {
+          "channel_name": "视野环球财经",
+          "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+          "handle": "@RhinoFinance",
+          "video_id": "WQCJfFODFVM",
+          "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
+          "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
+          "published": "2026-12-19T00:33:04+00:00",
+          "source_status": "link-only",
+          "content_source": "metadata only",
+          "transcript_status": "failed",
+          "transcript_language": null,
+          "transcript_source": "unknown",
+          "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WQCJfFODFVM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!; manual zh-Hans: yt-dlp did not produce manual subtitles for zh-Hans; manual zh: ERROR: [youtube] WQCJfFODFVM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies; manual zh-CN: yt-dlp did not produce manual subtitles for zh-CN; manual en: yt-dlp did not produce manual subtitles for en; auto zh-Hans: yt-dlp did not produce auto subtitles for zh-Hans; auto zh: yt-dlp did not produce auto subtitles for zh; auto zh-CN: ERROR: [youtube] WQCJfFODFVM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies; auto en: ERROR: [youtube] WQCJfFODFVM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+          "asr_status": "failed",
+          "asr_model": "large-v3-turbo",
+          "asr_error": "zh: yt-dlp audio download failed after 3 attempt(s): ERROR: [youtube] WQCJfFODFVM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+          "status_observed_at": "2026-12-25T11:28:37.898365+00:00"
+        },
+        {
+          "channel_name": "NaNa说美股",
+          "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+          "handle": "@NaNaShuoMeiGu",
+          "video_id": "VYjvpMqqFSM",
+          "title": "可以躺平了！NaNa说美股(2026.12.18)",
+          "url": "https://www.youtube.com/watch?v=VYjvpMqqFSM",
+          "published": "2026-12-19T00:05:25+00:00",
+          "source_status": "captions",
+          "content_source": "YouTube captions",
+          "transcript_status": "success",
+          "transcript_language": "zh-Hans",
+          "transcript_source": "manual_caption",
+          "transcript_error": null,
+          "asr_status": "skipped",
+          "asr_model": null,
+          "asr_error": "Transcript succeeded or dry-run skipped ASR",
+          "status_observed_at": "2026-12-25T11:28:39.413696+00:00",
+          "text_sha256": "57a0979baf11b5504666382ea9b767d1ea28678a9ab1e108871b8b8bd2eb2967"
+        }
+      ],
+      "summary_html": "<h2>美股三巫日反弹：AI 估值修复与宏观隐忧并存</h2><p><strong>内容来源：</strong>YouTube captions + metadata only</p><p><strong>文本质量提示：</strong>以下来源没有可用字幕或转写文本，仅按元数据保留：视野环球财经。 来源视频 NaNa 说美股基于 YouTube 字幕转录，内容完整度较高，未发现明显截断或严重 ASR 错误；视野环球财经仅提供标题元数据，无具体文本内容可供分析。</p><h3>来源视频</h3><ul><li><strong>视野环球财经：</strong><a href=\"https://www.youtube.com/watch?v=WQCJfFODFVM\">美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！</a><br><small>2026-12-19T00:33:04+00:00 · 内容来源：metadata only</small></li><li><strong>NaNa说美股：</strong><a href=\"https://www.youtube.com/watch?v=VYjvpMqqFSM\">可以躺平了！NaNa说美股(2026.12.18)</a><br><small>2026-12-19T00:05:25+00:00 · 内容来源：YouTube captions</small></li></ul><p><strong>一句话总结：</strong>美股在三巫日及期权到期效应推动下集体收涨，科技股领涨但面临技术阻力与波动率定价分歧，同时日本央行加息引发流动性担忧。</p><h3>按股票 / 指数 / 行业 / 宏观主题融合</h3><section><h3>标普 500 / SPX <small>(index / 偏多但谨慎（震荡修复）)</small></h3><p><strong>合并摘要：</strong>标普 500 指数在三大股指集体收涨的背景下表现强劲，盘中突破关键阻力位 7250 并站上 7300。NaNa 认为这是期权到期后的空头回补与对冲买盘推动的估值修复，而非宏观基本面反转，短期可能进入震荡修复阶段。视野环球财经未提及具体点位分析。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>看涨但预期转为震荡，认为反弹是筹码结构与波动率崩塌驱动的估值修复，非宏观拐点；短期需警惕获利回吐，长期取决于 AI 订单验证及通胀数据。 证据/依据：指数轻松击穿 7250 并站上 7300；VIX 暴跌至 17.39 形成机械逼空；摩根大通领口期权组合可能牵引指数向 7245-7380 区域靠拢。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>市场情绪从极度悲观转向乐观</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 强调技术面阻力（7350/7430）和波动率风险，视野环球财经未提供具体技术观点。</li></ul><p><strong>事实背景：</strong></p><ul><li>标普 500 涨 1.46%，纳指涨 1.92%。</li><li>VIX 单日暴跌 14.7%，两天内跌至 17.39。</li><li>三巫日期权交割规模创纪录（约 7.6 万亿美元）。</li><li>摩根大通领口期权组合保护下限设在 7245 点。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>VIX 与实际波动率利差拉大，若出现利空 VIX 可能重新抬头。</li><li>指数冲上 7350 点后做市商对冲策略改变，上涨阻力增加。</li><li>跌破 7200 点可能导致结构支撑失效。</li></ul></section><section><h3>纳指 / NDX <small>(index / 偏多（科技成长主导）)</small></h3><p><strong>合并摘要：</strong>纳指涨幅领先标普和道指，主要受科技成长股推动。NaNa 指出 QQQ 反弹力度强于大盘，资金流向被过度压制的科技估值区域。视野环球财经未提及具体表现。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>看好科技成长方向，认为 QQQ 触及 50 日均线，只要不跌破 660 即可看涨至年线 685；但上方 685-695 区域存在强阻力。 证据/依据：QQQ 本周累涨 5.83%，明显强于标普与道指；触及 50 日均线支撑。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>科技股是本轮反弹的核心驱动力</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 提供了具体的支撑位（660）和阻力位（685-695），视野环球财经未提供。</li></ul><p><strong>事实背景：</strong></p><ul><li>纳指涨 1.92%。</li><li>QQQ 触及 50 日均线。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>接近 685-695 区域（20 周均线与斐波那契分割线重合）需做好利润保护。</li><li>若回落跌破 660，看涨逻辑可能失效。</li></ul></section><section><h3>美光科技 / MU <small>(stock / 中性偏空（短期承压）)</small></h3><p><strong>合并摘要：</strong>尽管半导体板块整体反弹，但美光因财报指引不及预期而股价下跌。NaNa 认为这是获利回吐及增速放缓担忧所致，存储行业周期规律再次引发关注。视野环球财经未提及。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>短期看空或震荡，股价因 Q2 营收指引（680 亿 vs 预期 700 亿）不及预期而下跌；机构虽维持买入评级但下调目标价，预计存储股行情类似过山车。 证据/依据：Q2 营收指引 680 亿美元未达 700 亿美元预期；股价昨日涨 7% 今日跌回年线附近。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>存储芯片需求面临下行压力</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 详细分析了财报细节及机构反应，视野环球财经未提供。</li></ul><p><strong>事实背景：</strong></p><ul><li>美光股价昨日涨 7%，今日因财报指引下跌。</li><li>Q2 营收指引 680 亿美元，华尔街预期 700 亿美元。</li><li>有报道称阿里巴巴、字节跳动等中国科技企业寻求削减存储芯片采购量。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>存储行业周期规律可能导致股价剧烈波动。</li><li>中国科技巨头削减采购进一步施压需求预期。</li><li>SK 海力士股价随之回落，板块情绪受拖累。</li></ul></section><section><h3>耐克 / NKE <small>(stock / 偏空（长期复苏漫长）)</small></h3><p><strong>合并摘要：</strong>NaNa 指出耐克财报全面不及预期，所有业务线销售额下滑，预计营收增长需等到 2029 财年。建议投资者不要因股价看似便宜而抄底。视野环球财经未提及。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>强烈看空或回避，认为复苏之路漫长，怀疑股价能否回到 20 美元；核心运动服饰及中国业务面临持续逆风。 证据/依据：总营收同比下降 11%；调整后每股收益 0.37 美元不及预期 0.39 美元；管理层预计销售将继续下滑至下一财年。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>公司基本面出现显著恶化</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 提供了详细的财务数据和未来预测，视野环球财经未提供。</li></ul><p><strong>事实背景：</strong></p><ul><li>总营收同比下降 11%。</li><li>调整后每股收益 0.37 美元，不及预期 0.39 美元。</li><li>公司计划冻结招聘并削减差旅开支。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>核心运动服饰、乔丹及中国业务板块持续逆风。</li><li>没有任何规模性亮点能抵消整体压力。</li><li>股价可能长期低迷，看不到底。</li></ul></section><section><h3>Palantir / PLTR <small>(stock / 偏多（高估值风险）)</small></h3><p><strong>合并摘要：</strong>Palantir 股价重回 200 美元上方逼近历史新高，机构看好其企业 AI 投资回报逻辑。NaNa 认为逻辑强硬但估值过高，个人难以入手。视野环球财经未提及。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>长期逻辑看好（企业规模化部署 AI），但短期因估值过高而谨慎；股价逼近历史新高。 证据/依据：股价重回 200 美元上方；华尔街多家机构近期看好增长前景。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>AI 应用商业化是核心驱动力</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 强调估值过高风险，视野环球财经未提供。</li></ul><p><strong>事实背景：</strong></p><ul><li>股价重回 200 美元上方。</li><li>企业 AI 投资逐渐转向实际商业回报。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>估值过高，存在回调风险。</li><li>需要更多可验证的连续订单证据来支撑高估值。</li></ul></section><section><h3>日本央行 / 宏观流动性 <small>(macro / 偏空（潜在压力）)</small></h3><p><strong>合并摘要：</strong>NaNa 指出日本央行加息至近 31 年高点，终结了全球套息交易的廉价资金来源，可能对美股流动性形成间接压力。视野环球财经未提及。</p><p><strong>按频道拆分：</strong></p><ul><li><strong>NaNa 说美股：</strong>警惕日本加息对全球流动性的负面影响，若日元走强或日债收益率上升，可能压制美股；市场已部分消化但风险犹存。 证据/依据：日本央行以 7-2 投票结果加息 25 个基点至 1.50%；过去低利率环境为全球套息提供廉价资金。</li><li><strong>视野环球财经：</strong>未提及 证据/依据：无文本内容</li></ul><p><strong>共同点：</strong></p><ul><li>宏观环境变化影响风险资产</li></ul><p><strong>差异：</strong></p><ul><li>NaNa 提供了具体的加息数据和历史背景，视野环球财经未提供。</li></ul><p><strong>事实背景：</strong></p><ul><li>日本央行基准利率推高至 1.50%（近 31 年高点）。</li><li>投票结果 7-2。</li></ul><p><strong>不确定性或风险：</strong></p><ul><li>日元后续走强可能形成间接压力。</li><li>日本国债收益率进一步上升的风险。</li><li>全球风险资产依赖的低成本流动性正在发生变化。</li></ul></section><h3>核心要点</h3><ul><li>美股在三巫日及期权到期效应推动下集体收涨，科技股领涨但面临技术阻力与波动率定价分歧。</li><li>VIX 暴跌至 17.39 形成机械逼空，但实际波动率仍高，利差拉大预示潜在风险。</li><li>美光科技因营收指引不及预期股价下跌，存储行业周期规律再次引发担忧。</li><li>耐克财报全面不及预期，预计营收增长需等到 2029 财年，复苏之路漫长。</li><li>Palantir 股价逼近历史新高，机构看好其 AI 商业化逻辑但估值过高。</li><li>日本央行加息至近 31 年高点，可能终结全球套息交易的廉价资金来源，对美股流动性构成潜在压力。</li><li>标普 500 短期可能进入震荡修复阶段，关键阻力位在 7350-7430，支撑位在 7200。</li></ul><h3>关键市场观点</h3><ul><li>{&#x27;view&#x27;: &#x27;美股反弹本质是 AI 产业链极度悲观后的估值修复，而非宏观宽松交易或基本面拐点。&#x27;, &#x27;source&#x27;: &#x27;NaNa 说美股&#x27;}</li><li>{&#x27;view&#x27;: &#x27;接下来的反弹中仓位需克制，最暴力赚钱阶段已过，更可能进入上涨与回撤交替的震荡修复阶段。&#x27;, &#x27;source&#x27;: &#x27;NaNa 说美股&#x27;}</li><li>{&#x27;view&#x27;: &#x27;只要标普 500 守住 7200 点，年底反弹结构依然成立；一旦冲上 7350 点附近，上涨阻力会增加。&#x27;, &#x27;source&#x27;: &#x27;NaNa 说美股&#x27;}</li></ul><h3>涉及的股票、指数、行业或宏观事件</h3><ul><li>标普 500 (SPX)</li><li>纳斯达克综合指数 (NDX)</li><li>道琼斯工业平均指数 (DJI)</li><li>纳指科技股 ETF (QQQ)</li><li>美光科技 (MU)</li><li>SK 海力士 (SKHY)</li><li>Palantir (PLTR)</li><li>耐克 (NKE)</li><li>日本央行加息</li><li>三巫日期权交割</li><li>VIX 波动率指数</li></ul><h3>对普通投资者的启发</h3><ul><li>在机械买盘即将耗尽、VIX 利差高企的当下，纪律往往比判断更重要。</li><li>年底临近，全球资本市场的资金博弈将愈发激烈，下周更适合在关键阻力位做好利润保护，而非情绪上头追高。</li><li>对于科技股投资，需做好承受剧烈波动的心理准备，尤其是存储和 AI 硬件板块。</li><li>不要仅因股价看似便宜（如耐克）而抄底，需关注基本面是否真正改善。</li></ul><p><strong>值不值得看原视频：</strong>值得</p><h3>需要注意的不确定性或风险</h3><ul><li>VIX 与实际波动率利差拉大，若出现新的利空，VIX 仍有重新抬头的空间。</li><li>指数在关键阻力区域（7350-7430）遇到抛售时，反弹可能受阻。</li><li>日本央行加息后，若日元走强或日债收益率上升，可能对美股流动性形成间接压力。</li><li>AI 资本开支能否出现更多可验证的连续订单证据尚不确定。</li></ul><p><strong>免责声明：</strong>该摘要仅用于信息整理，不构成投资建议。</p><!-- coverage --><p>正文待补齐（1/2）；摘要待更新。视野环球财经：暂时无法获取视频音频，稍后重试。</p><!-- /coverage -->",
+      "coverage_status": "pending",
+      "completion_status": "pending",
+      "summary_input_hash": "22a798e0d556f36db944078354c5bb3e54e868173c4415e4bea1306c0163fdf3",
+      "summary_attempt_input_hash": "22a798e0d556f36db944078354c5bb3e54e868173c4415e4bea1306c0163fdf3",
       "summary_attempt_status": "success",
       "summary_attempt_error": null
     }
