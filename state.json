@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T11:30:52.910857+00:00",
+  "last_run_at": "2026-12-26T11:27:46.590608+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -3444,6 +3444,42 @@
       "access_status": null,
       "access_reason": null,
       "status_observed_at": "2026-12-20T05:11:44.079604+00:00"
+    },
+    "Y03b4IQbPWs": {
+      "channel_name": "视野环球财经",
+      "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+      "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
+      "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
+      "published": "2026-12-24T00:09:43+00:00",
+      "processed_at": "2026-12-26T11:26:35.468903+00:00",
+      "daily_digest_id": "daily-Y03b4IQbPWs-DqvMgleLH0U",
+      "transcript_status": "unavailable",
+      "transcript_language": null,
+      "transcript_source": "unknown",
+      "asr_status": "success",
+      "summary_status": "success",
+      "source_status": "ASR",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-26T11:23:31.669688+00:00"
+    },
+    "DqvMgleLH0U": {
+      "channel_name": "NaNa说美股",
+      "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+      "title": "一路山歌向山顶爬！NaNa说美股(2026.12.23)",
+      "url": "https://www.youtube.com/watch?v=DqvMgleLH0U",
+      "published": "2026-12-23T23:56:04+00:00",
+      "processed_at": "2026-12-26T11:26:35.468903+00:00",
+      "daily_digest_id": "daily-Y03b4IQbPWs-DqvMgleLH0U",
+      "transcript_status": "success",
+      "transcript_language": "zh-Hans",
+      "transcript_source": "manual_caption",
+      "asr_status": "skipped",
+      "summary_status": "success",
+      "source_status": "captions",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-26T11:23:32.881034+00:00"
     }
   },
   "daily_digests": {
@@ -4742,8 +4778,8 @@
       "completion_status": "complete"
     },
     "daily-v2KyRWv3SHc-jJ1Oirhggg8": {
-      "processed_at": "2026-12-20T05:21:22.411493+00:00",
-      "last_attempted_at": "2026-12-20T05:21:22.411493+00:00",
+      "processed_at": "2026-12-26T11:27:46.590608+00:00",
+      "last_attempted_at": "2026-12-26T11:27:46.590608+00:00",
       "source_video_ids": [
         "v2KyRWv3SHc",
         "jJ1Oirhggg8"
@@ -4857,6 +4893,19 @@
       "source_status": "mixed",
       "coverage_status": "pending",
       "completion_status": "pending"
+    },
+    "daily-Y03b4IQbPWs-DqvMgleLH0U": {
+      "processed_at": "2026-12-26T11:26:35.468903+00:00",
+      "last_attempted_at": "2026-12-26T11:26:35.468903+00:00",
+      "source_video_ids": [
+        "Y03b4IQbPWs",
+        "DqvMgleLH0U"
+      ],
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
+      "source_status": "mixed",
+      "coverage_status": "complete",
+      "completion_status": "complete"
     }
   }
 }
