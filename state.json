@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-26T11:27:46.590608+00:00",
+  "last_run_at": "2026-12-28T05:13:43.999381+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -4882,8 +4882,8 @@
       "completion_status": "complete"
     },
     "daily-WQCJfFODFVM-VYjvpMqqFSM": {
-      "processed_at": "2026-12-25T11:30:52.910857+00:00",
-      "last_attempted_at": "2026-12-25T11:30:52.910857+00:00",
+      "processed_at": "2026-12-28T05:13:43.999381+00:00",
+      "last_attempted_at": "2026-12-28T05:13:43.999381+00:00",
       "source_video_ids": [
         "WQCJfFODFVM",
         "VYjvpMqqFSM"
@@ -4891,8 +4891,8 @@
       "summary_status": "success",
       "summary_model": "qwen3.5-9b",
       "source_status": "mixed",
-      "coverage_status": "pending",
-      "completion_status": "pending"
+      "coverage_status": "complete",
+      "completion_status": "complete"
     },
     "daily-Y03b4IQbPWs-DqvMgleLH0U": {
       "processed_at": "2026-12-26T11:26:35.468903+00:00",
