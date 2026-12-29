@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-28T05:13:43.999381+00:00",
+  "last_run_at": "2026-12-29T04:07:56.979239+00:00",
   "processed_videos": {
     "NSMf7BkBNgo": {
       "channel_name": "视野环球财经",
@@ -3480,6 +3480,42 @@
       "access_status": null,
       "access_reason": null,
       "status_observed_at": "2026-12-26T11:23:32.881034+00:00"
+    },
+    "y17JvYmsAFk": {
+      "channel_name": "视野环球财经",
+      "channel_id": "UCFQsi7WaF5X41tcuOryDk8w",
+      "title": "美股 交投清淡，四个消息！（好好过节）",
+      "url": "https://www.youtube.com/watch?v=y17JvYmsAFk",
+      "published": "2026-12-28T23:57:34+00:00",
+      "processed_at": "2026-12-29T04:06:38.845483+00:00",
+      "daily_digest_id": "daily-y17JvYmsAFk-VekBtWHv9Ds",
+      "transcript_status": "unavailable",
+      "transcript_language": null,
+      "transcript_source": "unknown",
+      "asr_status": "failed",
+      "summary_status": "success",
+      "source_status": "link-only",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-29T04:04:15.854639+00:00"
+    },
+    "VekBtWHv9Ds": {
+      "channel_name": "NaNa说美股",
+      "channel_id": "UCFhJ8ZFg9W4kLwFTBBNIjOw",
+      "title": "年底麻木了…. NaNa说美股(2026.12.28)",
+      "url": "https://www.youtube.com/watch?v=VekBtWHv9Ds",
+      "published": "2026-12-28T23:18:51+00:00",
+      "processed_at": "2026-12-29T04:06:38.845483+00:00",
+      "daily_digest_id": "daily-y17JvYmsAFk-VekBtWHv9Ds",
+      "transcript_status": "success",
+      "transcript_language": "zh-Hans",
+      "transcript_source": "manual_caption",
+      "asr_status": "skipped",
+      "summary_status": "success",
+      "source_status": "captions",
+      "access_status": null,
+      "access_reason": null,
+      "status_observed_at": "2026-12-29T04:04:16.741754+00:00"
     }
   },
   "daily_digests": {
@@ -4778,8 +4814,8 @@
       "completion_status": "complete"
     },
     "daily-v2KyRWv3SHc-jJ1Oirhggg8": {
-      "processed_at": "2026-12-26T11:27:46.590608+00:00",
-      "last_attempted_at": "2026-12-26T11:27:46.590608+00:00",
+      "processed_at": "2026-12-29T04:07:56.979239+00:00",
+      "last_attempted_at": "2026-12-29T04:07:56.979239+00:00",
       "source_video_ids": [
         "v2KyRWv3SHc",
         "jJ1Oirhggg8"
@@ -4906,6 +4942,19 @@
       "source_status": "mixed",
       "coverage_status": "complete",
       "completion_status": "complete"
+    },
+    "daily-y17JvYmsAFk-VekBtWHv9Ds": {
+      "processed_at": "2026-12-29T04:06:38.845483+00:00",
+      "last_attempted_at": "2026-12-29T04:06:38.845483+00:00",
+      "source_video_ids": [
+        "y17JvYmsAFk",
+        "VekBtWHv9Ds"
+      ],
+      "summary_status": "success",
+      "summary_model": "qwen3.5-9b",
+      "source_status": "mixed",
+      "coverage_status": "pending",
+      "completion_status": "pending"
     }
   }
 }
